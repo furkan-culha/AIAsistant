@@ -39,13 +39,13 @@ An AI-powered mobile assistant built with **React Native CLI**. Users can chat w
 Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/UdemigGPT.git
+git clone https://github.com/furkan-culha/AlAsistant.git
 ```
 
 Navigate into the project
 
 ```bash
-cd UdemigGPT
+cd AlAsistant
 ```
 
 Install dependencies
